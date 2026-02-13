@@ -144,7 +144,12 @@ export class TLPostgresPool implements PostgresPool {
 		const id = this.i++
 		this.log.debug('creating client', id)
 		const client = (this._client = new TLPostgresPoolClient(this.env))
-		await client._client.connect()
+		try {
+			await client._client.connect()
+		} catch (e) {
+			this._client = undefined
+			throw e
+		}
 		this._client._releasePromise = promiseWithResolve()
 		this._client._releasePromise.then(() => {
 			this.log.debug('releasing client', id)
