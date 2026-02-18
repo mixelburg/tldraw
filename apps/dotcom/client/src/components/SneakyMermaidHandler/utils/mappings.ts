@@ -1,0 +1,67 @@
+import { TLArrowShapeArrowheadStyle, TLDefaultDashStyle, TLGeoShape } from 'tldraw'
+
+export function mapEdgeTypeToArrowhead(type: string | undefined): TLArrowShapeArrowheadStyle {
+	if (!type) return 'arrow'
+	if (type.includes('point')) return 'arrow'
+	if (type.includes('circle')) return 'dot'
+	if (type.includes('cross')) return 'bar'
+	if (type.includes('open')) return 'none'
+	return 'arrow'
+}
+
+export function mapFlowShapeTypeToGeo(type: string | undefined): TLGeoShape['props']['geo'] {
+	switch (type) {
+		case 'diamond':
+			return 'diamond'
+		case 'ellipse':
+		case 'circle':
+		case 'doublecircle':
+			return 'ellipse'
+		case 'stadium':
+		case 'cylinder':
+			return 'oval'
+		case 'hexagon':
+			return 'hexagon'
+		case 'trapezoid':
+		case 'inv_trapezoid':
+			return 'trapezoid'
+		case 'lean_right':
+			return 'rhombus'
+		case 'lean_left':
+			return 'rhombus-2'
+		case 'square':
+		case 'rect':
+		case 'round':
+		case 'subroutine':
+		default:
+			return 'rectangle'
+	}
+}
+
+export function mapEdgeStrokeToDash(stroke: string | undefined): TLDefaultDashStyle {
+	if (!stroke) return 'solid'
+	if (stroke === 'dotted') return 'dotted'
+	return 'solid'
+}
+
+export function estimateFlowNodeSize(
+	type: string | undefined,
+	label: string | undefined
+): { w: number; h: number } {
+	const charWidth = 16
+	const paddingX = 50
+	const lineHeight = 28
+	const paddingY = 40
+	const minW = 100
+
+	const textW = (label?.length || 0) * charWidth
+	let w = Math.max(minW, textW + paddingX)
+	let h = lineHeight + paddingY
+
+	if (type === 'diamond') {
+		w = Math.max(w * 1.4, 120)
+		h = Math.max(h * 1.4, 120)
+	}
+
+	return { w, h }
+}
