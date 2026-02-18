@@ -1,0 +1,2032 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`createMermaidDiagram > flowchart > LR flowchart 1`] = `
+{
+  "bindings": [
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+  ],
+  "shapes": [
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": -0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 172,
+          "y": 0,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 458,
+      "y": 360,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Start",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 130,
+      },
+      "type": "geo",
+      "x": 393,
+      "y": 326,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Stop",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 114,
+      },
+      "type": "geo",
+      "x": 573,
+      "y": 326,
+    },
+  ],
+}
+`;
+
+exports[`createMermaidDiagram > flowchart > flowchart with subgraphs 1`] = `
+{
+  "bindings": [
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+  ],
+  "shapes": [
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 118,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 98,
+      "y": 92,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 118,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 98,
+      "y": 92,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 118,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 98,
+      "y": 92,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 118,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 492,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 294,
+      "y": 306,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "color": "black",
+        "h": 292,
+        "name": "one",
+        "w": 196,
+      },
+      "type": "frame",
+      "x": 196,
+      "y": 214,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "color": "black",
+        "h": 292,
+        "name": "two",
+        "w": 196,
+      },
+      "type": "frame",
+      "x": 442,
+      "y": 214,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "color": "black",
+        "h": 292,
+        "name": "three",
+        "w": 196,
+      },
+      "type": "frame",
+      "x": 688,
+      "y": 214,
+    },
+    {
+      "isLocked": true,
+      "props": {
+        "align": "middle",
+        "color": "grey",
+        "dash": "solid",
+        "fill": "solid",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 292,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "s",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 196,
+      },
+      "type": "geo",
+      "x": 0,
+      "y": 0,
+    },
+    {
+      "isLocked": true,
+      "props": {
+        "align": "middle",
+        "color": "grey",
+        "dash": "solid",
+        "fill": "solid",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 292,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "s",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 196,
+      },
+      "type": "geo",
+      "x": 0,
+      "y": 0,
+    },
+    {
+      "isLocked": true,
+      "props": {
+        "align": "middle",
+        "color": "grey",
+        "dash": "solid",
+        "fill": "solid",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 292,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "s",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 196,
+      },
+      "type": "geo",
+      "x": 0,
+      "y": 0,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "a1",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 48,
+      "y": 58,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "b1",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 48,
+      "y": 58,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "c1",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 48,
+      "y": 58,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "a2",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 48,
+      "y": 176,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "b2",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 48,
+      "y": 176,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "c2",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 48,
+      "y": 176,
+    },
+  ],
+}
+`;
+
+exports[`createMermaidDiagram > flowchart > simple TD flowchart 1`] = `
+{
+  "bindings": [
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+  ],
+  "shapes": [
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 10.914103126634984,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 144,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Yes",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 42.5,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 498,
+      "y": 276,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": -0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 144,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 540,
+      "y": 132,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": -19.88705913767915,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 42.5,
+          "y": 312,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "No",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 540,
+      "y": 276,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "diamond",
+        "growY": 0,
+        "h": 120,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Is it?",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 204.39999999999998,
+      },
+      "type": "geo",
+      "x": 438,
+      "y": 216,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "OK",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 448,
+      "y": 386,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Start",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 130,
+      },
+      "type": "geo",
+      "x": 475,
+      "y": 98,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 68,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "End",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 100,
+      },
+      "type": "geo",
+      "x": 533,
+      "y": 554,
+    },
+  ],
+}
+`;
+
+exports[`createMermaidDiagram > sequence diagram > simple sequence diagram 1`] = `
+{
+  "bindings": [
+    {
+      "props": {
+        "isExact": true,
+        "isPrecise": true,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": true,
+        "isPrecise": true,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": true,
+        "isPrecise": true,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 1,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": true,
+        "isPrecise": true,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 1,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+  ],
+  "shapes": [
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "none",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "dotted",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 300,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "s",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 390,
+      "y": 190,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 300,
+          "y": 0,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Hello John, how are you?",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 390,
+      "y": 230,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "dotted",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 0,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Great!",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 300,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 390,
+      "y": 310,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 300,
+          "y": 0,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "See you later!",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 390,
+      "y": 390,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "none",
+        "arrowheadStart": "none",
+        "bend": 0,
+        "color": "black",
+        "dash": "dotted",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 300,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "s",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 690,
+      "y": 190,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 70,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Alice",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 200,
+      },
+      "type": "geo",
+      "x": 290,
+      "y": 120,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 70,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Alice",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 200,
+      },
+      "type": "geo",
+      "x": 290,
+      "y": 490,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 70,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "John",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 200,
+      },
+      "type": "geo",
+      "x": 590,
+      "y": 120,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 70,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "John",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 200,
+      },
+      "type": "geo",
+      "x": 590,
+      "y": 490,
+    },
+  ],
+}
+`;
+
+exports[`createMermaidDiagram > state diagram > simple state diagram 1`] = `
+{
+  "bindings": [
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "end",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+    {
+      "props": {
+        "isExact": false,
+        "isPrecise": false,
+        "normalizedAnchor": {
+          "x": 0.5,
+          "y": 0.5,
+        },
+        "snap": "none",
+        "terminal": "start",
+      },
+      "type": "arrow",
+    },
+  ],
+  "shapes": [
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": -0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 138,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 540,
+      "y": 60,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 9,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 160,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 540,
+      "y": 198,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": 9,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 0,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 160,
+        },
+      },
+      "type": "arrow",
+      "x": 540,
+      "y": 198,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": -0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 160,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 540,
+      "y": 358,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "arrowheadEnd": "arrow",
+        "arrowheadStart": "none",
+        "bend": -0,
+        "color": "black",
+        "dash": "solid",
+        "elbowMidPoint": 0.5,
+        "end": {
+          "x": 0,
+          "y": 140,
+        },
+        "fill": "none",
+        "font": "draw",
+        "kind": "arc",
+        "labelColor": "black",
+        "labelPosition": 0.5,
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "start": {
+          "x": 0,
+          "y": 0,
+        },
+      },
+      "type": "arrow",
+      "x": 540,
+      "y": 518,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 80,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Still",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 200,
+      },
+      "type": "geo",
+      "x": 440,
+      "y": 158,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 80,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Moving",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 200,
+      },
+      "type": "geo",
+      "x": 440,
+      "y": 318,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "rectangle",
+        "growY": 0,
+        "h": 80,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Crash",
+                  "type": "text",
+                },
+              ],
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 200,
+      },
+      "type": "geo",
+      "x": 440,
+      "y": 478,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "none",
+        "font": "draw",
+        "geo": "ellipse",
+        "growY": 0,
+        "h": 40,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 40,
+      },
+      "type": "geo",
+      "x": 520,
+      "y": 638,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "solid",
+        "font": "draw",
+        "geo": "ellipse",
+        "growY": 0,
+        "h": 36,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 36,
+      },
+      "type": "geo",
+      "x": 522,
+      "y": 42,
+    },
+    {
+      "isLocked": false,
+      "props": {
+        "align": "middle",
+        "color": "black",
+        "dash": "draw",
+        "fill": "solid",
+        "font": "draw",
+        "geo": "ellipse",
+        "growY": 0,
+        "h": 24,
+        "labelColor": "black",
+        "richText": {
+          "content": [
+            {
+              "type": "paragraph",
+            },
+          ],
+          "type": "doc",
+        },
+        "scale": 1,
+        "size": "m",
+        "url": "",
+        "verticalAlign": "middle",
+        "w": 24,
+      },
+      "type": "geo",
+      "x": 528,
+      "y": 646,
+    },
+  ],
+}
+`;
